@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar pin persistence",
+    "description": "Remembers your manual left-sidebar pin and unpin choices across DSH restarts. Use the sidebar's existing pin and More menu controls as usual. Preconfigured panels remain shown; Plugins stays pinned. Temporary workaround verified on DSH 0.3.0-rc.5, enabled only when the runtime sidebar interface matches. Pin choices are local to this browser origin; disable this plugin before upgrading DSH. No network access or separate settings page."
+  }
+}

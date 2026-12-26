@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <title>Persistent sidebar pin</title>
+  <path d="M11 7h14l-3 8 4 5H10l4-5-3-8Z" fill="#B9D4F8"/>
+  <path d="M18 20v8" stroke="#3D78C9" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="18" cy="29" r="1.8" fill="#3D78C9"/>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "name": "dsh-sidebar-pin-persistence",
+  "version": "0.1.1",
+  "description": "Persists manual left-sidebar pin and unpin choices across DSH restarts.",
+  "license": "MIT",
+  "author": "laurence8023",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "pin",
+    "persistence"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laurence8023/dsh-sidebar-pin-persistence.git"
+  },
+  "homepage": "https://github.com/laurence8023/dsh-sidebar-pin-persistence#readme",
+  "bugs": {
+    "url": "https://github.com/laurence8023/dsh-sidebar-pin-persistence/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
