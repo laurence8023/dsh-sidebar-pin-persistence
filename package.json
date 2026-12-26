@@ -1,7 +1,7 @@
 {
   "name": "dsh-sidebar-pin-persistence",
   "version": "0.1.1",
-  "description": "Persists manual left-sidebar pin and unpin choices across DSH restarts.",
+  "description": "Workaround for a DSH sidebar bug: built-in pin and unpin choices reset after restart. Persists only those manual choices.",
   "license": "MIT",
   "author": "laurence8023",
   "keywords": [
